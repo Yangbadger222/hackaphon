@@ -1,3 +1,5 @@
+
+
 # 🐴 H.O.R.S.E. v0.1
 
 > **Heuristic Operational Robot & Shooting Engine**
@@ -124,7 +126,7 @@ hackaphon/
 | 样式 | Tailwind CSS 4 |
 | 游戏渲染 | Canvas 2D（无第三方引擎） |
 | 后端 | Node.js + Express |
-| AI 对话 | DeepSeek API（LLM 实时生成） |
+| AI 对话 | Anthropic 兼容 API（LLM 实时生成） |
 | 测试 | Node.js 内置 Test Runner |
 
 ---
